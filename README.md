@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Mohamed Walid
 
-<!--
-**mohamdwalid20/mohamdwalid20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Full-Stack Developer
+I build modern web and mobile applications using:
+- React.js
+- ASP.NET MVC
+- C#
+- Flutter
+- SQL Server
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I am a passionate Software Developer student focused on building real-world projects and improving my problem-solving skills.
+
+---
+
+## 📂 Projects
+- Inventory Management System (ASP.NET MVC)
+- React Web Applications
+- Flutter Mobile Apps
+
+---
+
+## 📫 Contact
+Always open to connect and collaborate!
